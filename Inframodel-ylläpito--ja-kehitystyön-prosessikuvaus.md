@@ -20,6 +20,14 @@ Inframodel tiedonsiirtoformaatin ylläpito- ja kehitystyön prosessi liittyy RYT
 
 Linkki julkaisuun: [https://buildingsmart.fi/en_GB/blog/rytv-project-program-9/rytv-hankeohjelman-projektin-kulku-aloituksesta-julkaisuksi-418](https://buildingsmart.fi/en_GB/blog/rytv-project-program-9/rytv-hankeohjelman-projektin-kulku-aloituksesta-julkaisuksi-418)
 
+![projektin kulku](https://user-images.githubusercontent.com/122269349/227489208-76506c3d-fa70-460f-a359-ea3c7e26597f.png)
+
+*Kuva. Projektin kulku aloitteesta julkaisuksi*
+
+<img width="860" alt="laadunvarmistus" src="https://user-images.githubusercontent.com/122269349/227489242-6055fb81-50d4-4d6a-9952-b340d9801f9b.png">
+
+*Kuva. Laadunvarmistus RYTV-hankeohjelman projekteissa*
+
 ## Prosessin tarkoitus
 	
 ### Toimijat
