@@ -23,13 +23,18 @@ Linkki julkaisuun: [https://buildingsmart.fi/en_GB/blog/rytv-project-program-9/r
 ## Prosessin tarkoitus
 	
 ### Toimijat
-Loppukäyttäjä - Käyttäjä = Helppo ja selkeä elämä
-Tekninen ylläpitoryhmä - Ylläpito = Jatkuva tekninen ylläpitotyö, tuki ja oikaisut
-RYTV projekti - Projektitiimi = Suunnitelmallinen vakiointityö
-RYTV päätoimikunta - Hyväksyjä = Ohjaus ja alan hyväksyntä julkaisuille
-RYTV tekninen toimikunta - Hyväksyjä = Tekninen validointi ja hyväksyntä
-Projektitoimisti - Tuki ja koordinointi = Projektin tuki, viestintä, koordinointi
-bSF toimialat - Koordinointi ja palaute = Q&A ja alan tarpeiden kerääminen
+
+- Loppukäyttäjä - Käyttäjä = Helppo ja selkeä elämä
+- Tekninen ylläpitoryhmä - Ylläpito = Jatkuva tekninen ylläpitotyö, tuki ja oikaisut
+- RYTV projekti - Projektitiimi = Suunnitelmallinen vakiointityö
+- RYTV päätoimikunta - Hyväksyjä = Ohjaus ja alan hyväksyntä julkaisuille
+- RYTV tekninen toimikunta - Hyväksyjä = Tekninen validointi ja hyväksyntä
+- Projektitoimisti - Tuki ja koordinointi = Projektin tuki, viestintä, koordinointi
+- bSF toimialat - Koordinointi ja palaute = Q&A ja alan tarpeiden kerääminen
+
+![RYTVorganisaatio](https://user-images.githubusercontent.com/122269349/227488530-8d30264c-1d62-4f6e-8fd5-5a634797f40c.png)
+
+*Kuva. RYTV organisaatiokaavio*
 
 ### Toimintatavat
 
@@ -94,4 +99,4 @@ Lisäykset tai uudistukset tehdään RYTV projektina, jonka käynnistämisessä 
 ## Liitteet
 ![IM standardization process REV2](https://user-images.githubusercontent.com/122269349/227475597-77b087ab-93fd-452c-b816-3f439448ab56.png)
 
-**Kuva. Prosessikartta**
+*Kuva. Prosessikartta*
