@@ -1,6 +1,6 @@
 **Versiohistoria**
 
-2023-03-21 Jari Kainuvaara - Lisätty proessikuvaus Github wikiin
+2023-03-24 Jari Kainuvaara - Lisätty proessikuvaus Github wikiin
 
 ## Johdanto
 
