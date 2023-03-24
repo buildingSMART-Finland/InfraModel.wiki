@@ -84,9 +84,13 @@ Prosessi lähtee liikkeelle loppukäyttäjistä, alan tarpeista ja näihin liitt
 
 Annettu palaute käsitellään ja luokitellaan kysymyksiin, kehitysideoihin ja virheraportteihin jonka jälkeen palautteet määritellään tarkemmin ja viedään Github alustalle. Q&A- ylläpito- ja kehitysalusta (Github) toimii ylläpidettävän ja julkaistavan tiedon ytimenä.
 
+Palautteen käsittelystä sekä Inframodel ylläpidosta vastaa jatkuva tekninen ylläpitotyöryhmä.
+
 Riippuen luokittelusta, prosessi jakautuu kolmeen osaan:
 
 ### 1. Q&A – kysymys tai kehitysidea
+
+**Julkaisutiheys:** Julkaisu tehdään aina kun uusi ohjeistus tai Q&A artikkeli on laadittu.
 
 Kysymyksiä ovat esimerkiksi tarkentavat ohjeistukset tai esimerkit standardin käytöstä erilaisissa käyttötapauksissa. Kysymyksiin vastataan Q&A artikkelilla ja/tai viestinnällä bSF verkostossa. Q&A artikkelit kulkevat irrallaan kehitysprojekteista ja tällä pyritään varmistamaan näiden jatkuva päivittyvyys ja ajantasaisuus. Q&A artikkeleiden laatimisesta vastaa jatkuva tekninen ylläpitotyöryhmä.
 
@@ -94,11 +98,15 @@ Kehitysideat käsitellään tapauskohtaisesti ja viedään Github alustalle. Mik
 
 ### 2. Dokumentaation oikaisu tai korjaus
 
+**Julkaisutiheys:** Julkaisu tehdään enintään neljä kertaa vuodessa, kerran vuosineljänneksen aikana (Q1-Q4). Julkaistava oikaisu tai korjaus esitellään bSF infra toimialan standardointiryhmälle ennen julkaisua.
+
 Dokumentaation oikaisuja tai korjauksia ovat dokumentaation kirjoitusvirheet, virheet kuvissa tai esimerkeissä. Dokumentaation oikaisu tai korjaus kuvataan inframodelin versioinnissa viimeisellä numerolla. (4.1.1 (corrigendum = oikaisu) - ei skeemamuutoksia, päivityksiä vain dokumentaatioon ). 
 
 Dokumentaation korjaukset voidaan tehdä ilman varsinaista projektia ns. tukityönä. Tällä tavoin varmistetaan mahdollisimman virheetön ja ajantasainen dokumentaatio. Dokumentaation oikaisua voi olla myös tukisivuston korjaukset.
 
 ### 3. Lisäys tai uudistus
+
+**Julkaisutiheys:** Julkaisu tehdään enintään kerran vuodessa RYTV-Projektien tuotoksena. Lisäyksen tai uudistuksen projekti noudattaa aina RYTV-projektimallia ja hyväksyntä tapahtuu RYTV toimintatapojen mukaan.
 
 Lisäys tai uudistus on korjausta laajempi toimenpide, jossa standardiin joko lisätään uusioa toimintoja tai tehdään laajempi uudistus. Lisäykset tai uudistukset kuvataan inframodelin versioinnissa kahdella ensimmäisellä numerolla. (4.2.0 (addition = lisäys) - skeemamuutokset taaksepäin yhteeensopivia tai 5.0.0 (edition = uudistus) - ei-yhteensopivat skeemamuutokset mahdollisia).
 
