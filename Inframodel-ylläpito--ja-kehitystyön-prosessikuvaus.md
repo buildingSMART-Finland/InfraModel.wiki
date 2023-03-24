@@ -1,8 +1,6 @@
-#Inframodel ylläpito- ja kehitystyön prosessikuvaus
+**Versiohistoria**
 
-## Versiohistoria
-
-2023-03-21 Jari Kainuvaara
+2023-03-21 Jari Kainuvaara - Lisätty proessikuvaus Github wikiin
 
 ## Johdanto
 
@@ -95,3 +93,5 @@ Lisäykset tai uudistukset tehdään RYTV projektina, jonka käynnistämisessä 
 
 ## Liitteet
 ![IM standardization process REV2](https://user-images.githubusercontent.com/122269349/227475597-77b087ab-93fd-452c-b816-3f439448ab56.png)
+
+**Kuva. Prosessikartta**
