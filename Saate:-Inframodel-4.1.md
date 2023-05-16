@@ -44,6 +44,7 @@ Julkaisuprosessi käynnistyy julkaisemalla aineisto alalle kommentoitavaksi, jon
 
 **Julkaistava materiaali**
 
+- Saate
 - IM 4.1 Skeema ja Dokumentaatio
 - Uudistettu käyttöohje
 - Ylläpito- ja kehitysprosessin kuvaus
