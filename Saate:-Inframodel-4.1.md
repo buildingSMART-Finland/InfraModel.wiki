@@ -7,12 +7,12 @@ Päivitys ja kehitystyö on tehty RYTV kehitysprojektissa vuosien 2022 - 2023 ai
 
 **Projektiryhmä:**
 
-Juuso Virtanen, Sitowise (PP)
-Juha Liukas, Sitowise (kommentoija)
-Juha Hyvärinen, JHY Consulting
-Jani Laukkanen, Arkance Systems Finland
-Mikko Vesanen, Novatron
-Jari Kainuvaara, Novatron
+- Juuso Virtanen, Sitowise (PP)
+- Juha Liukas, Sitowise (kommentoija)
+- Juha Hyvärinen, JHY Consulting
+- Jani Laukkanen, Arkance Systems Finland
+- Mikko Vesanen, Novatron
+- Jari Kainuvaara, Novatron
 
 Projektin lähtötietoina toimi buildingSMART Finlandin vuosien 2018 - 2022 työpajojen muistiot, sähköpostiviestit, inframallintamisen ideaseinä sekä Inframallintamisen kehittäämisen projektien (2019, 2020, 2022) muistiot, työpajat sekä selvitykset. Lisäksi lähtötietojen keräämisen yhteydessä pidettiin alalle yksi avoin työpaja, jossa kehitystarpeiden luokittelua sekä uusia kehitysideoita kerättiin alalta.
 
@@ -20,7 +20,7 @@ Inframodel 4.1 julkaisu tapahtuu vuoden 2023 aikana.
 
 Julkaisuprosessi käynnistyy julkaisemalla aineisto alalle kommentoitavaksi, jonka jälkeen Inframodel4.1 aineistot hyväksytään RYTV toimikunnassa. Hyväksynnän jälkeen IM4.1 julkaistaan RYTV toimikunnan ja/tai Rakennustietomallin osoittamalle verkkosivulle. 
 
-### Inframodel 4.1 pähkinänkuoressa:
+## Inframodel 4.1 pähkinänkuoressa:
 
 **Teknologia, prosessi ja ohjeistukset**
 
@@ -42,14 +42,28 @@ Julkaisuprosessi käynnistyy julkaisemalla aineisto alalle kommentoitavaksi, jon
 - Turvarajat ja varoalueet - Muutos mahdollistaa tilavaraus- ja turvaetäisyystiedon siirtämisen
 - Aluemaiselle tiedolle ominaisuudeksi pinta-ala – Mahdollistaa pinta-ala tiedon myös aluerajauksille
 
+## Luovutusmateriaali ja projektin luovutus
+
 **Julkaistava materiaali**
+
+Ehdotamme seuraavaa: 
+
+- alalle julkaistaan käyttöön uusi versio Inframodel tiedonsiirtostandardista (versio 4.1).
+- Kyseisen standardin ylläpito- ja kehitystyö tehdään jatkossa Github alustalla. (Github alustalla toimiva dokumenttiautomaatio mahdollistaa tulevaisuudessa esim. IFC standardin kehityksen ja ylläpidon, käyttöohjeen ylläpidon, nimikkeistöjen tai käyttöohjeiden kehityksen ja ylläpidon.
+- Luovutamme buildingSMART Finlandin Github tilille admin oikeudet Rakennustietomalli Oy.lle.
+- Ylläpito- ja kehitysprosessi otetaan käyttöön Inframodel ylläpito- ja kehitystyössä. Kehitysprosessia voidaan soveltaa jatkossa myös muuhun vakiointityöhön.
+- Ylläpito- ja kehitysprosessissa kuvattu jatkuva ylläpitotyö käynnistetään osana jatkuvaa vakiointityötä. Jatkuvaa kehitys- ja ylläpitotyötä on mm. Käyttöohjeen ylläpito ja kehitys, Skeemadokumentaation pienet korjaukset, kehitysideoiden ja palautteiden kerääminen ja käsittely sekä mahdollisten laajempien kehitysprojektien projektiehdotusten ja suunnitelmien laatiminen erikseen sovittaessa.
+- Palautekanavan perustaminen osaksi ohjeiden, vaatimusten ja standardien kehitystä ja ylläpitoa. (Inframodel standardiin liittyvä palaute ja kehitysideat voidaan kerätä suoraan Githubiin ns. "tiketteinä", jotka voidaan sitoa toimenpiteisiin, muutoksiin ja joita palautteen antaja voi itse seurata työn edetessä. (Palautekanava, eli keskitetty mekanismi palautteiden, ideoiden ja kysymysten esittämiseen tulisi perustaa mahdollisimman pian ja palautekäsittelyn tulee olla jatkuvaa ja katkeamatonta.)
+
+**Luovutettava materiaali**
 
 - Saate
 - IM 4.1 Skeema ja Dokumentaatio
 - Uudistettu käyttöohje
 - Ylläpito- ja kehitysprosessin kuvaus
-- Muutosten ja laajennosten versioseloste
 
 
-17.5.2023 Jari Kainuvaara, Novatron
+17.5.2023 
+Projektiryhmän puolesta 
+Jari Kainuvaara, Novatron
 
