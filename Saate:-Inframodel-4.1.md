@@ -29,9 +29,18 @@ Julkaisuprosessi käynnistyy julkaisemalla aineisto alalle kommentoitavaksi, jon
 - Ylläpito- ja kehitysprosessin määrittäminen
 - Ohjeen uudelleenjäsentely ja sisällyttäminen ylläpito- ja kehitysprosessiin
 
-**Tärkeimmät muutokset ja laajennokset standardissa**
+**Tärkeimmät muutokset ja laajennokset Inframodel 4.1 versiossa**
 
-- *todo tähän Janin lista*
+- Vapaamuotoiset ominaisuustiedot – Mahdollistavat entistä laajemman kohdekohtaisen ominaisuustiedon siirtämisen standardin avulla
+- Metadatan laajempi hyödyntäminen – esim. Tiedostokohtaisesti voidaan osoittaa kuka on tiedon omistaja
+- Määrätiedot - Pintojen ja aluerajojen mukana voidaan kuljettaa tietoa pinta-alasta ja tilavuustiedosta
+- Kaapelitiedon välittäminen selkeämpää – Kaapelitiedot siirtyvät skeemassa pipenetwork elementin alle 
+- Putkille ja kaivoille lisätty ominaisuustietoja – Kaivon pohjanpaksuus - Putken lujuusluokka
+- Liikennemerkkitietojen siirtäminen – Mahdollista siirtää liikennemerkkien, pylväiden ja jalustan tietoja
+- Kaiteet ja aidat – Pylväsväli lisätty ominaisuustietoihin
+- Name attribuutit uniikeiksi – Määritellään name-attribuutit tiedostokohtaisesti uniikeiksi
+- Turvarajat ja varoalueet - Muutos mahdollistaa tilavaraus- ja turvaetäisyystiedon siirtämisen
+- Aluemaiselle tiedolle ominaisuudeksi pinta-ala – Mahdollistaa pinta-ala tiedon myös aluerajauksille
 
 **Julkaistava materiaali**
 
