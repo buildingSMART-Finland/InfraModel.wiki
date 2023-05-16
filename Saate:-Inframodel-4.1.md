@@ -25,6 +25,7 @@ Julkaisuprosessi käynnistyy julkaisemalla aineisto alalle kommentoitavaksi, jon
 **Teknologia, prosessi ja ohjeistukset**
 
 - Siirtyminen dokumenttipohjaisen skeeman, dokumentaation ja ohjeen hallinnasta ja ylläpidosta ohjelmalliseen ja osin automatisoituun hallinta- ja ylläpitoalustaan (Github)
+- ylläpitoalustaan sidottu työnkulku palautteiden, kehitysideoiden ja ylläpitoprosessin hallitsemiseen ja seurantaan.
 - Inframodel versionumeroinnin vakiointi ja ohjeistaminen
 - Ylläpito- ja kehitysprosessin määrittäminen
 - Ohjeen uudelleenjäsentely ja sisällyttäminen ylläpito- ja kehitysprosessiin
@@ -44,15 +45,13 @@ Julkaisuprosessi käynnistyy julkaisemalla aineisto alalle kommentoitavaksi, jon
 
 ## Luovutusmateriaali ja projektin luovutus
 
-**Julkaistava materiaali**
-
 Ehdotamme seuraavaa: 
 
-- alalle julkaistaan käyttöön uusi versio Inframodel tiedonsiirtostandardista (versio 4.1).
-- Kyseisen standardin ylläpito- ja kehitystyö tehdään jatkossa Github alustalla. (Github alustalla toimiva dokumenttiautomaatio mahdollistaa tulevaisuudessa esim. IFC standardin kehityksen ja ylläpidon, käyttöohjeen ylläpidon, nimikkeistöjen tai käyttöohjeiden kehityksen ja ylläpidon.
+- Alalle julkaistaan käyttöön uusi versio Inframodel tiedonsiirtostandardista (skeema ja dokumentaatio - versio 4.1).
+- Kyseisen standardin ylläpito- ja kehitystyö tehdään jatkossa Github alustalla, jonne skeema, dokumentaatio, ohjeistus sekä prosessi on toteutettu. (Github alustalla toimiva dokumenttiautomaatio mahdollistaa tulevaisuudessa esim. IFC standardin kehityksen ja ylläpidon, käyttöohjeen ylläpidon, nimikkeistöjen tai käyttöohjeiden kehityksen ja ylläpidon.
 - Luovutamme buildingSMART Finlandin Github tilille admin oikeudet Rakennustietomalli Oy.lle.
 - Ylläpito- ja kehitysprosessi otetaan käyttöön Inframodel ylläpito- ja kehitystyössä. Kehitysprosessia voidaan soveltaa jatkossa myös muuhun vakiointityöhön.
-- Ylläpito- ja kehitysprosessissa kuvattu jatkuva ylläpitotyö käynnistetään osana jatkuvaa vakiointityötä. Jatkuvaa kehitys- ja ylläpitotyötä on mm. Käyttöohjeen ylläpito ja kehitys, Skeemadokumentaation pienet korjaukset, kehitysideoiden ja palautteiden kerääminen ja käsittely sekä mahdollisten laajempien kehitysprojektien projektiehdotusten ja suunnitelmien laatiminen erikseen sovittaessa.
+- Ylläpito- ja kehitysprosessissa kuvattu jatkuva ylläpitotyö käynnistetään RYTV rahoitteisena, osana jatkuvaa vakiointityötä. Jatkuvaa kehitys- ja ylläpitotyötä on mm. Käyttöohjeen ylläpito ja kehitys, Skeemadokumentaation pienet korjaukset, kehitysideoiden ja palautteiden kerääminen ja käsittely sekä mahdollisten laajempien kehitysprojektien projektiehdotusten ja suunnitelmien laatiminen erikseen sovittaessa.
 - Palautekanavan perustaminen osaksi ohjeiden, vaatimusten ja standardien kehitystä ja ylläpitoa. (Inframodel standardiin liittyvä palaute ja kehitysideat voidaan kerätä suoraan Githubiin ns. "tiketteinä", jotka voidaan sitoa toimenpiteisiin, muutoksiin ja joita palautteen antaja voi itse seurata työn edetessä. (Palautekanava, eli keskitetty mekanismi palautteiden, ideoiden ja kysymysten esittämiseen tulisi perustaa mahdollisimman pian ja palautekäsittelyn tulee olla jatkuvaa ja katkeamatonta.)
 
 **Luovutettava materiaali**
