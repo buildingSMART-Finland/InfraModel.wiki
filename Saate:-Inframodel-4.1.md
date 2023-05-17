@@ -52,7 +52,7 @@ Ehdotamme seuraavaa:
 - Luovutamme buildingSMART Finlandin Github tilille admin oikeudet Rakennustietomalli Oy.lle.
 - Ylläpito- ja kehitysprosessi otetaan käyttöön Inframodel ylläpito- ja kehitystyössä. Kehitysprosessia voidaan soveltaa jatkossa myös muuhun vakiointityöhön.
 - Ylläpito- ja kehitysprosessissa kuvattu jatkuva ylläpitotyö käynnistetään RYTV rahoitteisena, osana jatkuvaa vakiointityötä. Jatkuvaa kehitys- ja ylläpitotyötä on mm. Käyttöohjeen ylläpito ja kehitys, Skeemadokumentaation pienet korjaukset, kehitysideoiden ja palautteiden kerääminen ja käsittely sekä mahdollisten laajempien kehitysprojektien projektiehdotusten ja suunnitelmien laatiminen erikseen sovittaessa.
-- Palautekanavan perustaminen osaksi ohjeiden, vaatimusten ja standardien kehitystä ja ylläpitoa. (Inframodel standardiin liittyvä palaute ja kehitysideat voidaan kerätä suoraan Githubiin ns. "tiketteinä", jotka voidaan sitoa toimenpiteisiin, muutoksiin ja joita palautteen antaja voi itse seurata työn edetessä. (Palautekanava, eli keskitetty mekanismi palautteiden, ideoiden ja kysymysten esittämiseen tulisi perustaa mahdollisimman pian ja palautekäsittelyn tulee olla jatkuvaa ja katkeamatonta.)
+- Palautekanavan perustaminen osaksi ohjeiden, vaatimusten ja standardien kehitystä ja ylläpitoa. (Inframodel standardiin liittyvä palaute ja kehitysideat voidaan kerätä suoraan Githubiin ns. "tiketteinä", jotka voidaan sitoa toimenpiteisiin, muutoksiin ja joita palautteen antaja voi itse seurata työn edetessä. Palautetikettien seuraaminen ja koordinointi tapahtuu Githubin omalla Kanban taululla. (Palautekanava, eli keskitetty mekanismi palautteiden, ideoiden ja kysymysten esittämiseen tulisi perustaa mahdollisimman pian ja palautekäsittelyn tulee olla jatkuvaa ja katkeamatonta.)
 
 **Luovutettava materiaali**
 
@@ -60,6 +60,7 @@ Ehdotamme seuraavaa:
 - IM 4.1 Skeema ja Dokumentaatio
 - Uudistettu käyttöohje
 - Ylläpito- ja kehitysprosessin kuvaus
+- Palautteen, kehitysideoiden ja tukikysymysten esimerkkilomakkeet
 
 
 17.5.2023 
