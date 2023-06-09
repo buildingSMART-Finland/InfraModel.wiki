@@ -65,7 +65,6 @@ Ehdotamme seuraavaa:
 - Palautteen, kehitysideoiden ja tukikysymysten esimerkkilomakkeet
 
 
-17.5.2023 
 Projektiryhmän puolesta 
 Jari Kainuvaara, Novatron
 
